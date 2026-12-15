@@ -58,7 +58,8 @@
     </context>
 
     <context id="type" style-ref="keyword">
-      <keyword>class</keyword>
+      <keyword>impl</keyword>
+      <keyword>struct</keyword>
       <keyword>trait</keyword>
     </context>
 
@@ -79,14 +80,22 @@
       <keyword>or</keyword>
       <keyword>pub</keyword>
       <keyword>return</keyword>
-      <keyword>static</keyword>
       <keyword>use</keyword>
       <keyword>var</keyword>
       <keyword>yield</keyword>
     </context>
 
     <context id="types" style-ref="type">
-      <keyword>Object</keyword>
+      <keyword>Any</keyword>
+      <keyword>Bool</keyword>
+      <keyword>Fn</keyword>
+      <keyword>List</keyword>
+      <keyword>Map</keyword>
+      <keyword>Null</keyword>
+      <keyword>Num</keyword>
+      <keyword>Str</keyword>
+      <keyword>Struct</keyword>
+      <keyword>Union</keyword>
       <!-- <keyword>bool</keyword> -->
       <!-- <keyword>isize</keyword> -->
       <!-- <keyword>usize</keyword> -->
