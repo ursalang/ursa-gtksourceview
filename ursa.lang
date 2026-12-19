@@ -39,7 +39,6 @@
     <!-- <style id="attribute"  name="Attribute"     map-to="def:preprocessor"/> -->
     <!-- <style id="macro"      name="Macro"         map-to="def:preprocessor"/> -->
     <style id="error"      name="Error"         map-to="def:error"/>
-    <!-- <style id="self"       name="Self"          map-to="ursa:identifier"/> -->
   </styles>
 
   <definitions>
@@ -55,6 +54,15 @@
     <context id="function" style-ref="keyword">
       <keyword>fn</keyword>
       <keyword>gen</keyword>
+    </context>
+
+    <!-- The name declared by a struct or trait declaration. -->
+    <context id="type-declaration">
+      <match>\b(struct|trait)\s+([A-Za-z_][A-Za-z0-9_]*)</match>
+      <include>
+        <context sub-pattern="1" style-ref="keyword"/>
+        <context sub-pattern="2" style-ref="type"/>
+      </include>
     </context>
 
     <context id="type" style-ref="keyword">
@@ -93,6 +101,7 @@
       <keyword>Map</keyword>
       <keyword>Null</keyword>
       <keyword>Num</keyword>
+      <keyword>Self</keyword>
       <keyword>Str</keyword>
       <keyword>Struct</keyword>
       <keyword>Union</keyword>
@@ -114,11 +123,6 @@
       <!-- <keyword>char</keyword> -->
       <!-- <keyword>str</keyword> -->
     </context>
-
-    <!-- <context id="self" style-ref="self"> -->
-    <!--   <keyword>Self</keyword> -->
-    <!--   <keyword>self</keyword> -->
-    <!-- </context> -->
 
     <context id="boolean" style-ref="boolean">
       <keyword>true</keyword>
@@ -262,10 +266,10 @@
         <context ref="def:c-like-comment" style-ref="comment"/>
         <context ref="comment-multiline-nested"/>
         <context ref="function"/>
+        <context ref="type-declaration"/>
         <context ref="type"/>
         <context ref="keywords"/>
         <context ref="types"/>
-        <!-- <context ref="self"/> -->
         <!-- <context ref="macro"/> -->
         <context ref="null"/>
         <context ref="boolean"/>
