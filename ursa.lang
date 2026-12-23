@@ -100,6 +100,7 @@
       <keyword>Any</keyword>
       <keyword>Bool</keyword>
       <keyword>DirValue</keyword>
+      <keyword>Eq</keyword>
       <keyword>Fn</keyword>
       <keyword>Gen</keyword>
       <keyword>List</keyword>
