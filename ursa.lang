@@ -31,7 +31,7 @@
     <!-- <style id="char"       name="Character"     map-to="def:character"/> -->
     <style id="keyword"    name="Keyword"       map-to="def:keyword"/>
     <style id="type"       name="Data Type"     map-to="def:type"/>
-    <style id="null"       name="Null value"    map-to="def:constant"/>
+    <style id="void"       name="Void value"    map-to="def:constant"/>
     <style id="boolean"    name="Boolean value" map-to="def:boolean"/>
     <style id="identifier" name="Identifier"    map-to="def:identifier"/>
     <style id="number"     name="Number"        map-to="def:number"/>
@@ -105,15 +105,13 @@
       <keyword>Gen</keyword>
       <keyword>List</keyword>
       <keyword>Map</keyword>
-      <keyword>Null</keyword>
       <keyword>Num</keyword>
       <keyword>Option</keyword>
       <keyword>Result</keyword>
       <keyword>Self</keyword>
       <keyword>Step</keyword>
       <keyword>Str</keyword>
-      <keyword>Struct</keyword>
-      <keyword>Union</keyword>
+      <keyword>Void</keyword>
       <!-- <keyword>bool</keyword> -->
       <!-- <keyword>isize</keyword> -->
       <!-- <keyword>usize</keyword> -->
@@ -138,8 +136,8 @@
       <keyword>false</keyword>
     </context>
 
-    <context id="null" style-ref="null">
-      <keyword>null</keyword>
+    <context id="void" style-ref="void">
+      <keyword>void</keyword>
     </context>
 
     <define-regex id="int-suffix" extended="true">
@@ -280,7 +278,7 @@
         <context ref="keywords"/>
         <context ref="types"/>
         <!-- <context ref="macro"/> -->
-        <context ref="null"/>
+        <context ref="void"/>
         <context ref="boolean"/>
         <context ref="number"/>
         <context ref="invalid-number"/>
