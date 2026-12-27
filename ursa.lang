@@ -100,6 +100,7 @@
     <context id="types" style-ref="type">
       <keyword>Any</keyword>
       <keyword>Bool</keyword>
+      <keyword>Bytes</keyword>
       <keyword>DirValue</keyword>
       <keyword>Eq</keyword>
       <keyword>Fn</keyword>
