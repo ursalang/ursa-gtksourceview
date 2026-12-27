@@ -56,9 +56,9 @@
       <keyword>gen</keyword>
     </context>
 
-    <!-- The name declared by a struct, enum or trait declaration. -->
+    <!-- The name declared by a struct, enum, trait or typealias declaration. -->
     <context id="type-declaration">
-      <match>\b(struct|enum|trait)\s+([A-Za-z_][A-Za-z0-9_]*)</match>
+      <match>\b(struct|enum|trait|typealias)\s+([A-Za-z_][A-Za-z0-9_]*)</match>
       <include>
         <context sub-pattern="1" style-ref="keyword"/>
         <context sub-pattern="2" style-ref="type"/>
@@ -70,6 +70,7 @@
       <keyword>impl</keyword>
       <keyword>struct</keyword>
       <keyword>trait</keyword>
+      <keyword>typealias</keyword>
     </context>
 
     <context id="keywords" style-ref="keyword">
