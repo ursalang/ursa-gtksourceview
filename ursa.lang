@@ -99,8 +99,10 @@
 
     <context id="types" style-ref="type">
       <keyword>Any</keyword>
+      <keyword>Arith</keyword>
       <keyword>Bool</keyword>
       <keyword>Bytes</keyword>
+      <keyword>Complex</keyword>
       <keyword>DirValue</keyword>
       <keyword>Eq</keyword>
       <keyword>Float</keyword>
@@ -165,7 +167,7 @@
     </define-regex>
 
     <define-regex id="num-suffix" extended="true">
-      \%{int-suffix}|\%{float-suffix}
+      \%{int-suffix}|(\%{float-suffix})i?
     </define-regex>
 
     <define-regex id="bin-digit" extended="true">
