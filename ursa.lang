@@ -104,8 +104,13 @@
       <keyword>DirValue</keyword>
       <keyword>Eq</keyword>
       <keyword>Float</keyword>
+      <keyword>Float32</keyword>
       <keyword>Fn</keyword>
       <keyword>Gen</keyword>
+      <keyword>Int8</keyword>
+      <keyword>Int16</keyword>
+      <keyword>Int32</keyword>
+      <keyword>Int64</keyword>
       <keyword>List</keyword>
       <keyword>Map</keyword>
       <keyword>Num</keyword>
@@ -114,6 +119,10 @@
       <keyword>Self</keyword>
       <keyword>Step</keyword>
       <keyword>Str</keyword>
+      <keyword>UInt8</keyword>
+      <keyword>UInt16</keyword>
+      <keyword>UInt32</keyword>
+      <keyword>UInt64</keyword>
       <keyword>Void</keyword>
       <!-- <keyword>bool</keyword> -->
       <!-- <keyword>isize</keyword> -->
